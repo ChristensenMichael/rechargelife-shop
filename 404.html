@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="da" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Siden blev ikke fundet (404) | RechargeLife Shop</title>
+  <meta name="description" content="Siden du ledte efter findes ikke på shop.rechargelife.dk. Gå tilbage til shoppen eller besøg rechargelife.dk." />
+  <meta name="robots" content="noindex, follow" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Belleza&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'rl-darkblue': '#013F58',
+            'rl-lightblue': '#B6CCD7',
+            'rl-taupe': '#94857B',
+            'rl-lightbg': '#E0DFD8',
+            'rl-black': '#151F28',
+          },
+          fontFamily: { 'sans': ['Inter', 'sans-serif'], 'serif': ['Belleza', 'serif'] }
+        }
+      }
+    }
+  </script>
+  <link rel="icon" href="/favicon.png" type="image/png" />
+</head>
+<body class="bg-[#FAF9F6] text-rl-black font-sans antialiased min-h-screen flex flex-col">
+  <header class="bg-rl-darkblue shadow-md sticky top-0 z-40 h-20 flex items-center">
+    <nav class="container mx-auto px-6 flex items-center justify-between w-full max-w-6xl">
+      <a href="/index.html" class="flex items-center gap-3">
+        <img
+          src="/pictures/Recharge%20Life_Large_Transparent_Variant%201.png"
+          alt="RechargeLife logo"
+          class="h-12 md:h-14 object-contain"
+          onerror="this.style.display='none'; document.getElementById('logo-fallback').classList.remove('hidden');"
+        />
+        <span id="logo-fallback" class="hidden font-serif text-2xl text-white tracking-wider">RechargeLife</span>
+        <span class="text-[11px] uppercase tracking-[0.2em] text-rl-lightblue border border-rl-lightblue/30 rounded-full px-2.5 py-0.5">Shop</span>
+      </a>
+      <a href="/index.html" class="text-sm text-white/90 hover:text-white transition">&larr; Tilbage til shoppen</a>
+    </nav>
+  </header>
+
+  <main class="flex-1 flex items-center justify-center py-16 px-6">
+    <div class="bg-white max-w-xl w-full rounded-3xl border border-rl-lightbg p-8 md:p-10 text-center shadow-sm space-y-5">
+      <span class="text-xs font-semibold uppercase tracking-[0.2em] text-rl-taupe">Fejl 404</span>
+      <h1 class="font-serif text-4xl text-rl-darkblue">Siden blev ikke fundet</h1>
+      <p class="text-sm text-rl-black/80 leading-relaxed">
+        Linket er muligvis forældet, eller produktet er flyttet. Find hurtigt vej videre herunder:
+      </p>
+      <div class="flex flex-col sm:flex-row justify-center gap-3 pt-2">
+        <a href="/index.html" class="bg-rl-darkblue hover:bg-rl-black text-white font-semibold px-6 py-3 rounded-full text-sm transition">
+          Gå til RechargeLife Shop
+        </a>
+        <a href="https://rechargelife.dk" class="border border-rl-darkblue text-rl-darkblue hover:bg-rl-lightbg/40 font-semibold px-6 py-3 rounded-full text-sm transition">
+          Klinikken (rechargelife.dk)
+        </a>
+      </div>
+      <div class="pt-4 border-t border-rl-lightbg text-xs text-rl-black/70 flex flex-wrap justify-center gap-4">
+        <a href="/index.html#produkter" class="underline hover:text-rl-darkblue">Alle produkter</a>
+        <a href="https://recoveryexpressen.dk" target="_blank" rel="noopener noreferrer" class="underline hover:text-rl-darkblue">Hjemmeleje (RecoveryExpressen) &#8599;</a>
+        <a href="/terms.html" class="underline hover:text-rl-darkblue">Handelsbetingelser</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="bg-rl-darkblue text-white py-8 border-t border-white/10 text-center text-xs text-rl-lightbg/75">
+    &copy; 2026 Re Charge Life ApS (RechargeLife) · Baldersvej 9, 3400 Hillerød · CVR: 45890589
+  </footer>
+</body>
+</html>

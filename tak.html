@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tak for din bestilling | RechargeLife Shop</title>
+  <meta name="robots" content="noindex, nofollow" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Belleza&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'rl-darkblue': '#013F58',
+            'rl-lightblue': '#B6CCD7',
+            'rl-taupe': '#94857B',
+            'rl-lightbg': '#E0DFD8',
+            'rl-black': '#151F28',
+          },
+          fontFamily: { 'sans': ['Inter', 'sans-serif'], 'serif': ['Belleza', 'serif'] }
+        }
+      }
+    }
+  </script>
+  <link rel="icon" href="favicon.png" type="image/png" />
+</head>
+<body class="bg-[#FAF9F6] text-rl-black font-sans antialiased min-h-screen flex flex-col">
+  <header class="bg-rl-darkblue h-20 flex items-center">
+    <nav class="container mx-auto px-6 flex items-center justify-between w-full max-w-6xl">
+      <a href="index.html" class="flex items-center gap-3">
+        <img
+          src="pictures/Recharge%20Life_Large_Transparent_Variant%201.png"
+          alt="RechargeLife logo"
+          class="h-12 md:h-14 object-contain"
+          onerror="this.style.display='none'; document.getElementById('logo-fallback').classList.remove('hidden');"
+        />
+        <span id="logo-fallback" class="hidden font-serif text-2xl text-white tracking-wider">RechargeLife</span>
+        <span class="text-[11px] uppercase tracking-[0.2em] text-rl-lightblue border border-rl-lightblue/30 rounded-full px-2.5 py-0.5">Shop</span>
+      </a>
+      <a href="index.html" class="text-sm text-white/85 hover:text-white">&larr; Tilbage til shoppen</a>
+    </nav>
+  </header>
+
+  <main class="flex-1 flex items-center justify-center py-16 px-6">
+    <div class="bg-white max-w-xl w-full rounded-3xl border border-rl-lightbg p-8 md:p-10 text-center shadow-sm">
+      <div class="w-14 h-14 mx-auto mb-5 rounded-full bg-rl-darkblue/10 text-rl-darkblue flex items-center justify-center text-2xl font-bold">&#10003;</div>
+      <span class="text-xs font-semibold uppercase tracking-[0.2em] text-rl-taupe">Ordrebekræftelse</span>
+      <h1 class="font-serif text-4xl text-rl-darkblue mt-2 mb-3">Tak for din bestilling</h1>
+      <p class="text-sm text-rl-black/80 leading-relaxed mb-6">
+        Vi har modtaget din betaling via Stripe, og der er automatisk sendt en kvittering til din e-mailadresse.
+      </p>
+      <div class="bg-[#FAF9F6] border border-rl-lightbg rounded-2xl p-5 text-left text-xs text-rl-black/80 space-y-2 mb-7">
+        <p><strong>Ved afhentning i Hillerød:</strong> Du får en SMS eller e-mail, så snart din ordre er klar på Baldersvej 9, 3400 Hillerød (typisk 1–2 hverdage).</p>
+        <p><strong>Ved forsendelse:</strong> Du modtager track &amp; trace, så snart pakken er afsendt (typisk 1–3 hverdage for lagervarer).</p>
+        <p><strong>Spørgsmål?</strong> Skriv til <a href="mailto:kontakt@rechargelife.dk" class="text-rl-darkblue underline">kontakt@rechargelife.dk</a> eller ring på <a href="tel:+4531443772" class="text-rl-darkblue underline">+45 31 44 37 72</a>.</p>
+      </div>
+      <div class="flex flex-wrap justify-center gap-3">
+        <a href="index.html" class="inline-block bg-rl-darkblue hover:bg-rl-black text-white font-semibold px-7 py-3.5 rounded-full text-sm transition">
+          Tilbage til shoppen
+        </a>
+        <a href="https://rechargelife.dk" class="inline-block border border-rl-darkblue text-rl-darkblue hover:bg-rl-lightbg/40 font-semibold px-6 py-3.5 rounded-full text-sm transition">
+          Besøg rechargelife.dk
+        </a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="bg-rl-darkblue text-white py-8 border-t border-white/10 text-center text-xs text-rl-lightbg/75">
+    &copy; 2026 Re Charge Life ApS (RechargeLife) · Baldersvej 9, 3400 Hillerød · CVR: 45890589
+  </footer>
+</body>
+</html>
